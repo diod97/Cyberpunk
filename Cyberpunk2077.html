@@ -1,0 +1,47 @@
+<!-- ffde00 -->
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cyberpunk</title>
+    <link rel="stylesheet" href="Cyberpunk77.css">
+  </head>
+  <body class="body">
+    <header class="header">
+        <div class="header-div">
+          <a href="index.html">
+            <img src="icon77.png" alt="Логотип Арасаки" class="header-icon">
+          </a>
+          <p class="header-title"data-text="Cyberpunk">Cyberpunk</p> 
+        </div>
+        <div class="headers-div-2">
+          <a class="header-ref" href="index.html" data-text="Main">> Main</a>
+          <a class="header-ref" href="Cyberpunk2076.html" data-text="Edgerunners">> Edgerunners</a>
+          <a class="header-ref" href="Cyberpunk2077.html" data-text="2077">> 2077</a>
+          <a class="header-ref" href="Cyberpunk2078.html" data-text="Edgerunners 2">> Edgerunners 2</a>
+          <a class="header-ref" onclick="ask()" data-text="RED">> RED</a>
+        </div>
+        
+        <script>
+          function ask() {
+            var userChoise = confirm("Перейти в раздел RED?");
+
+            if (userChoise) {
+              window.location.href = "CyberpunkRED.html";
+            }
+          }
+        </script>
+
+    </header>
+    <main class="Main">
+        <div class="MainContent">
+          <div class="TextWrapper">
+            <a class="MainContentCont">
+              > Стань легендой Найт-Сити. Масштабная ролевая игра в открытом мире, ставшая главным интерактивным воплощением жанра. Вы берете на себя роль наемника Ви, в чьей голове оказывается экспериментальный биочип с цифровой копией рокера-бунтаря Джонни Сильверхенда. Вместе с дополнением «Призрачная свобода» и крупными обновлениями игра предлагает полную свободу стиля: от скрытного нетраннинга до штурма с боевыми имплантами в городе, где у каждого выбора есть последствия.
+            </a>
+          </div>
+      </div>
+    </main>
+  </body>
+</html>

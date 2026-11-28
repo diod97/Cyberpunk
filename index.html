@@ -1,0 +1,55 @@
+﻿<!-- ffde00 -->
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cyberpunk</title>
+    <link rel="stylesheet" href="index.css">
+  </head>
+  <body class="body">
+    <header class="header">
+        <div class="header-div">
+          <a href="index.html">
+            <img src="icon.png" alt="Логотип Арасаки" class="header-icon">
+          </a>
+          <p class="header-title" data-text="Cyberpunk">Cyberpunk</p> 
+        </div>
+        <div class="headers-div-2">
+          <a class="header-ref" href="index.html" data-text="Main">> Main</a>
+          <a class="header-ref" href="Cyberpunk2076.html" data-text="Edgerunners">> Edgerunners</a>
+          <a class="header-ref" href="Cyberpunk2077.html" data-text="2077">> 2077</a>
+          <a class="header-ref" href="Cyberpunk2078.html" data-text="Edgerunners 2">> Edgerunners 2</a>
+          <a class="header-ref" onclick="ask()" data-text="RED">> RED</a>
+        </div>
+        
+        <script>
+          function ask() {
+            var userChoise = confirm("Перейти в раздел RED?");
+
+            if (userChoise) {
+              window.location.href = "CyberpunkRED.html";
+            }
+          }
+        </script>
+
+    </header>
+    <main class="Main">
+      <div class="MainContent">
+        <div class="AvatarGlitch">
+          <img class="Avatar" src="Delamain.jpg" alt="Аватар Деламейн">
+          <img class="Avatar Scare Scare-2" src="Delamain2.jpg" alt="Аватар Деламейн">
+          <img class="Avatar Scare Scare-1" src="Delamain3.jpg" alt="Аватар Деламейн">
+        </div>
+        <div class="TextWrapper">
+          <p class="MainContentCont">
+            > Добро пожаловать в мир неоновых огней, безграничных технологий и жестоких реалий мегаполисов. Киберпанк — это не просто жанр фантастики, а зеркало цифровой эпохи, построенное на главном контрасте: «высокие технологии — низкий уровень жизни».
+          </p>
+          <p class="MainContentCont">
+            > В этом мире границы между человеком и машиной стёрты. Нейроимпланты, искусственный интеллект и киберпространство стали повседневностью, но реальная власть принадлежит бездушным мегакорпорациям, а улицы принадлежат хакерам, наёмникам и одиночкам, бросившим вызов системе.  
+          </p>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
